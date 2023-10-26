@@ -1,2 +1,2 @@
 **Q: In chrome whenever I copy a link the program adds two entries of the link. one with and one without the http(s):\\-part.**
-A: This is a functionality coming out of chrome itself to resolve this go to the url context menu and press always show full URL.
+A: This is a functionality coming out of chrome itself. to resolve this go to the url context menu and press always show full URL.
